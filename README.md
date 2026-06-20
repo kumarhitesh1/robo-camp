@@ -233,3 +233,7 @@ Also returns 400 for an invalid email format or invalid phone format.
 
 - `.env` files are gitignored in both `frontend/` and `server/` — see the setup steps above for the values each one needs.
 - Form validation (required fields, email format, phone format) runs on both the frontend and the backend.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
