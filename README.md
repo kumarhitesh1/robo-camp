@@ -9,7 +9,6 @@
 
 A responsive workshop landing page built for Kidrove, with a React + TypeScript frontend and an Express + MongoDB backend for handling registration enquiries.
 
-
 ![Hero section](screenshots/ss1.png)
 
 ## Features
@@ -116,8 +115,8 @@ workshop-landing-page/
 ### 1. Clone the repository
 
 ```bash
-git clone <repo-url>
-cd workshop-landing-page
+git clone https://github.com/kumarhitesh1/robo-camp.git
+cd robo-camp
 ```
 
 ### 2. Backend setup
